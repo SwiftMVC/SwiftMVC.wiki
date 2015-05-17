@@ -2,6 +2,7 @@ A framework that is easy to conﬁgure standard format for storing, and method f
 
 **Why INI?**
 The INI (initialization) ﬁle format is the standard format for conﬁguration ﬁles in the Windows operating system. It is simple to change, and relatively simple to parse. Fortunately for us, PHP also comes with a handy  parse_ini_ﬁle() function that will greatly simplify the creation of our settings parser. We should try to create a parser that will allow us to use dot notation for our keys/values.
+
 ``
 database.default.type     = mysql
 database.default.host     = localhost
