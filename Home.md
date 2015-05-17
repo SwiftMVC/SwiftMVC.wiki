@@ -1,1 +1,1 @@
-Welcome to the SwiftMVC wiki!
+We are not trying to re-create a MVC Framework when there are many framework out there.  When is a good time to reinvent the wheel? Only when you have a better wheel!
