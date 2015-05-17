@@ -9,7 +9,7 @@ The INI (initialization) ﬁle format is the standard format for conﬁguration 
     database.default.username = username
     database.default.password = password
     database.default.port     = 3306
-    database.default.schema   = prophpmvc
+    database.default.schema   = phpmvc
 ``
 
 **Security**
